@@ -18,4 +18,4 @@ Bu paket, ROS 2 Humble üzerinde turtlesim_node ve daire_param düğümlerini kt
 
 ## Uygulama Çıktısı (İki Kaplumbağa)
 
-![Iki Kaplumbaga](<Ekran Görüntü - 2026-12-17 22-43-34.png>)
+<img src="Ekran%20Görüntü%20-%202026-12-17%2022-43-34.png" width="700">
